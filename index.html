@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bennydog Gang - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Bennydog Gang</h1>
+    <nav>
+      <button onclick="window.location.href='index.html'">Home</button>
+      <button onclick="window.location.href='games.html'">Games</button>
+      <button onclick="window.location.href='social.html'">Social</button>
+      <button onclick="window.location.href='contact.html'">Contact</button>
+    </nav>
+  </header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h2 class="glow-text">Welcome to <span>Bennydog Gang</span></h2>
+    <p>
+      Hi, I’m <strong>Benny</strong> — a 15-year-old Roblox developer and content creator.  
+      I build fun and exciting Roblox experiences while sharing my journey with the community.  
+    </p>
+    <div class="hero-buttons">
+      <button onclick="window.location.href='games.html'">🎮 Play My Games</button>
+      <button onclick="window.location.href='social.html'">📺 Watch on YouTube</button>
+      <button onclick="window.location.href='contact.html'">📬 Get in Touch</button>
+    </div>
+  </div>
+</section>
+
+  <!-- About Me -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I’ve always loved creating stories, worlds, and adventures. Roblox gives me the tools to bring those ideas to life.  
+      When I’m not building games, I’m recording content and connecting with players from around the world.  
+    </p>
+    <p>
+      My mission is simple: <em>to entertain, inspire, and learn more about game design while growing an awesome community.</em>  
+      Thanks for stopping by — I can’t wait to share more with you! 🚀
+    </p>
+  </section>
+
+  <!-- Featured Games -->
+  <section class="featured">
+    <h2>Featured Games</h2>
+    <div class="card-container">
+      <div class="card" onclick="openModal('Adventure Quest is a Roblox game full of challenges and fun exploration!')">
+        <img src="game1.jpg" alt="Game 1">
+        <h3>Adventure Quest</h3>
+        <p>Embark on an epic Roblox journey filled with quests and surprises.</p>
+        <button onclick="window.location.href='games.html'">Explore More</button>
+      </div>
+      <div class="card" onclick="openModal('Challenge Arena is a competitive game where you test skills with friends!')">
+        <img src="game2.jpg" alt="Game 2">
+        <h3>Challenge Arena</h3>
+        <p>Face off against friends in fun multiplayer competitions.</p>
+        <button onclick="window.location.href='games.html'">Explore More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Section -->
+  <section class="social-links">
+    <h2>Follow Me</h2>
+    <p>Stay updated with my latest games, videos, and community events:</p>
+    <div class="social-icons">
+      <button onclick="window.open('https://www.youtube.com/@YOURCHANNEL','_blank')"><i class="fab fa-youtube"></i> YouTube</button>
+      <button onclick="window.open('https://www.roblox.com/users/YOURID/profile','_blank')"><i class="fas fa-gamepad"></i> Roblox</button>
+      <button onclick="window.open('https://twitter.com/YOURHANDLE','_blank')"><i class="fab fa-twitter"></i> Twitter</button>
+      <button onclick="window.open('https://discord.gg/YOURINVITE','_blank')"><i class="fab fa-discord"></i> Discord</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Bennydog Gang | Built with ❤️ by Benny</p>
+  </footer>
+
+  <!-- Popup Modal -->
+  <div id="popupModal" class="modal">
+    <div class="modal-content">
+      <h2>Info</h2>
+      <p id="modalText">This is a popup message!</p>
+      <button onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

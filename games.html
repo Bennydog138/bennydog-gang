@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bennydog Gang - Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Bennydog Gang</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="social.html">Social</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>My Roblox Games</h2>
+    <div class="card-container">
+      <div class="card" onclick="openModal('This is my first Roblox game!')">
+        <img src="hiltop.png" alt="Game 1">
+        <h3>Hiltop Primary School</h3>
+        <p>Do you like Ro-Schools? This is for you! We host daily sessions from 17:40 till 19:00 BST/GMT</p>
+        <a href="https://discord.gg/2qNzcqJ4W5" target="_blank">Join Our Server</a>
+      </div>
+
+      <div class="card" onclick="openModal('This game is about challenges and fun!')">
+        <img src="oakstone.png" alt="Game 2">
+        <h3>Oakstone Secondary School</h3>
+        <p>Do you like Ro-Schools? This is for you! We host daily sessions from 19:00 till 20:20 BST/GMT</p>
+        <a href="https://discord.gg/Xvtwdmhz3d" target="_blank">Join Our Server</a>
+      </div>
+
+      <div class="card" onclick="openModal('This game is about challenges and fun!')">
+        <img src="travel.png" alt="Game 2">
+        <h3>Travel Inn</h3>
+        <p>Do you like Ro-Hotels? This is for you! We are based of the IRL company Premier Inn and we are currently in development looking to open middle of October.</p>
+        <a href="https://discord.gg/sqHDPua8kV" target="_blank">Join Our Server</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Bennydog Gang</p>
+  </footer>
+
+  <!-- Popup Modal -->
+  <div id="popupModal" class="modal">
+    <div class="modal-content">
+      <h2>Info</h2>
+      <p id="modalText">This is a popup message!</p>
+      <button onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
